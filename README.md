@@ -19,13 +19,13 @@ Unity向けGoogle Sheetsデータ連携パッケージです。
 3. 以下のURLを入力：
 
 ```
-https://github.com/M1zuki018/crystar-network
+https://github.com/M1zuki018/crystar-network.git
 ```
 
 ### 特定のバージョンをインストール
 
 ```
-https://github.com/M1zuki018/crystar-network#v1.0.0
+https://github.com/M1zuki018/crystar-network#v1.0.0.git
 ```
 
 ### 手動インストール
@@ -35,7 +35,7 @@ https://github.com/M1zuki018/crystar-network#v1.0.0
 ```json
 {
   "dependencies": {
-    "com.crystar.network": "https://github.com/M1zuki018/crystar-network"
+    "com.crystar.network": "https://github.com/M1zuki018/crystar-network.git"
   }
 }
 ```

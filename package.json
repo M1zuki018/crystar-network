@@ -1,7 +1,7 @@
 {
   "name": "com.crystar.network",
   "version": "1.0.0",
-  "displayName": "CryStar Network",
+  "displayName": "CryStar.Network",
   "description": "GoogleApisを利用してGoogleスプレッドシートとUnityで情報のやり取りを行います。",
   "unity": "2022.3",
   "documentationUrl": "https://github.com/M1zuki018/crystar-network#readme",
